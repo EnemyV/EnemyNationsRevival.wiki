@@ -20,3 +20,5 @@ The complete Enemy Nations manual, converted verbatim from the game's original `
 15. [Credits](Manual-Credits)
 
 > Note: the manual describes the game as shipped in 1997. Where release 3.x behaves differently (SDL2 engine, cross-platform multiplayer, edicts), the modern pages under **Project** in the sidebar take precedence.
+
+Also: [Retail Manual Scan](Manual-Retail-Scan), the full 1997 box manual as a PDF.

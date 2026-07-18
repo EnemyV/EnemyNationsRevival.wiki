@@ -38,4 +38,4 @@ Uses Miles Sound System from RAD Software. Copyright © 1994-1996 by Miles Desig
 
 ---
 
-[← Support](Manual-Support) · [Index](Manual)
+[← Support](Manual-Support) · [Index](Manual) · [Retail Scan →](Manual-Retail-Scan)

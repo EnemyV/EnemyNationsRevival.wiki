@@ -18,3 +18,4 @@
 - [Terrain](Manual-Terrain)
 - [Support](Manual-Support)
 - [Credits](Manual-Credits)
+- [Retail Scan (PDF)](Manual-Retail-Scan)
