@@ -1,13 +1,5 @@
 **[Home](Home)**
 
-**Project**
-- [Changelog 2.x → 3.0](Changelog-2.x-to-3.0)
-- [Getting Started](Getting-Started)
-- [Building from Source](Building-from-Source)
-- [FAQ](FAQ)
-- [Troubleshooting](Troubleshooting)
-- [Multiplayer Guide](Multiplayer-Guide)
-
 **Original Manual (1996)**
 - [Manual index](Manual)
 - [Introduction](Manual-Introduction)
