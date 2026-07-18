@@ -146,4 +146,6 @@ This will exit Enemy Nations™ (but the real question is why would anyone ever 
 
 This will minimize the game (and kill the sound). This is very useful if your boss walks in while you are playing.
 
-[Manual index](Manual)
+---
+
+[← A Quick Guide](Manual-A-Quick-Guide) · [Index](Manual) · [Playing the Game →](Manual-Playing-the-Game)

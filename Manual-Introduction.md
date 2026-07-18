@@ -30,4 +30,6 @@ This document is designed to help you understand the many unique and exciting fe
 2. The second section takes you through the first mission of the Training Grounds, after which you will be able to play the game without further reading.
 3. The third section takes you through all the game elements and features one by one. This third section should serve as a reference to you while you play the game.
 
-[Manual index](Manual)
+---
+
+[← Title and License](Manual-Title-and-License) · [Index](Manual) · [History →](Manual-History)

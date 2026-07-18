@@ -425,4 +425,6 @@ These info boxes are essential to effective game-play. For vehicles, the box ind
 
 Note: Be careful that you have the proper window type selected. It’s very easy to bang on the ESC key when a window other than the main map is selected and wonder why the vehicles are still selected.
 
-[Manual index](Manual)
+---
+
+[← Starting a Game](Manual-Starting-a-Game) · [Index](Manual) · [Advanced Concepts →](Manual-Advanced-Concepts)

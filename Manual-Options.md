@@ -46,4 +46,6 @@ The file en_ini.wri discusses all other settings for Enemy Nations™. These set
 
 But they are documented because they allow more control over the game and you may wish to exercise that control. If you make changes in enations.ini and then the game will not run – delete the file enations.ini and everything will revert back to it's default.
 
-[Manual index](Manual)
+---
+
+[← Multi-Player Games](Manual-Multi-Player-Games) · [Index](Manual) · [Races →](Manual-Races)

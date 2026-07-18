@@ -22,4 +22,6 @@ Negotiations ensued and years later, a compromise is announced. Each race will s
 
 Your orders are simple: Do whatever it takes to be the dominant race on the new planet. There is no second chance. This is the one opportunity to establish the human race on another planet and your leadership will determine the future of our colony.
 
-[Manual index](Manual)
+---
+
+[← Introduction](Manual-Introduction) · [Index](Manual) · [A Quick Guide →](Manual-A-Quick-Guide)

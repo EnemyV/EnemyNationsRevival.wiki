@@ -370,4 +370,6 @@ Direct Connect is a fancy way of saying a serial, null-modem, or RS-232 connecti
 
 **Port** is the port number the cable is connected to. The combo-box will only show ports not in use so if a communication application presently is using the port, you will not be able to select the correct port.
 
-[Manual index](Manual)
+---
+
+[← Training Grounds](Manual-Training-Grounds) · [Index](Manual) · [Options →](Manual-Options)

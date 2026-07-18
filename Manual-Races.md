@@ -80,4 +80,6 @@ A very weak race, the Ekoda excel at nothing. (This race exists to give better p
 
 A race that is very skilled in all parts of a civilian economy. Unfortunately, the Byarian are terrible warriors.
 
-[Manual index](Manual)
+---
+
+[← Options](Manual-Options) · [Index](Manual) · [Buildings →](Manual-Buildings)

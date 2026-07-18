@@ -2,6 +2,7 @@
 
 **Original Manual (1996)**
 - [Manual index](Manual)
+- [Title and License](Manual-Title-and-License)
 - [Introduction](Manual-Introduction)
 - [History](Manual-History)
 - [A Quick Guide](Manual-A-Quick-Guide)

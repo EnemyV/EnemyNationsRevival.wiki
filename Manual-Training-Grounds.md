@@ -66,4 +66,6 @@ When your Lumber Mill has harvested 1000 units of lumber, you will be told that 
 
 Unlike many strategy games, Enemy Nations™ is not constrained to fixed scenarios. Each time you play Enemy Nations™, a new planet is generated randomly, using sophisticated fractal calculations. Terrain is distributed differently, minerals are distributed differently -- every time you play. And as you make progress through missions, you will realize that you start each mission exactly where you left off at the last mission, taking with you all your buildings, vehicles, research, and resources. Critical errors early in the game will come back to haunt you later. Take care how you build your colony, because you will have to sustain it throughout your entire conquest!
 
-[Manual index](Manual)
+---
+
+[← Advanced Concepts](Manual-Advanced-Concepts) · [Index](Manual) · [Multi-Player Games →](Manual-Multi-Player-Games)

@@ -326,4 +326,6 @@ When you do click on the Give button you will receive a dialog listing the numbe
 
 > Note: Remember, if your last embassy is destroyed, all relations set higher than neutral are reduced back to neutral. So you can destroy other player’s alliances by taking out their embassies. And they can do the same to you.
 
-[Manual index](Manual)
+---
+
+[← Playing the Game](Manual-Playing-the-Game) · [Index](Manual) · [Training Grounds →](Manual-Training-Grounds)

@@ -122,4 +122,6 @@
 
 **Xilitium Mine** The Xilitium Mine will become available to you in the later stages of the game, after necessary research. Xilitium, when harvested from the ground, can be very useful in the construction of advanced weapons.
 
-[Manual index](Manual)
+---
+
+[← Races](Manual-Races) · [Index](Manual) · [Vehicles →](Manual-Vehicles)

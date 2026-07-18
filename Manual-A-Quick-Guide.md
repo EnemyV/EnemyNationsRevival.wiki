@@ -40,4 +40,6 @@ You now need to build your economy. Double click on a crane and you can then pic
 
 Read the chapter titled Short-Cut Keys and then you’re ready to play.
 
-[Manual index](Manual)
+---
+
+[← History](Manual-History) · [Index](Manual) · [Starting a Game →](Manual-Starting-a-Game)

@@ -2,6 +2,7 @@
 
 The complete Enemy Nations manual, converted verbatim from the game's original `manual.doc` (Windward Studios, 1996–97) as preserved in this repository. Chapter by chapter:
 
+0. [Title and License](Manual-Title-and-License)
 1. [Introduction](Manual-Introduction)
 2. [History](Manual-History)
 3. [A Quick Guide](Manual-A-Quick-Guide)

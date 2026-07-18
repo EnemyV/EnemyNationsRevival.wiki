@@ -78,4 +78,6 @@
 
 **Truck** Use Trucks to route materials from storage to construction sites and from mines to smelter to factories.
 
-[Manual index](Manual)
+---
+
+[← Buildings](Manual-Buildings) · [Index](Manual) · [Terrain →](Manual-Terrain)

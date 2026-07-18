@@ -28,4 +28,6 @@ Different terrain has different effects on the travel speed of different vehicle
 
 **Swamp** Shallow ponds and small islands of fertile dirt, slows down most vehicles.
 
-[Manual index](Manual)
+---
+
+[← Vehicles](Manual-Vehicles) · [Index](Manual) · [Support →](Manual-Support)

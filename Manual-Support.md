@@ -16,4 +16,6 @@ And many times you will find the answer to your question posted on the news grou
 
 Finally, if the above doesn’t solve your problem, then please call us. Technical Support is at 612-321-9470 and is open from 9:00 - 4:00 central time Monday - Friday (excluding holidays).
 
-[Manual index](Manual)
+---
+
+[← Terrain](Manual-Terrain) · [Index](Manual) · [Credits →](Manual-Credits)
