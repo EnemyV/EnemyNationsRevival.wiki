@@ -20,7 +20,7 @@ To build a strong economy, you will need to harvest many materials from the plan
 
 Lumber is needed, among other things, to create buildings. Lumber is harvested by building Lumber Mills near forests. As the Lumber Mill generates lumber, you will see the amount of lumber in the building increase. Trucks will then route the lumber to the appropriate buildings.
 
-![](manual-images/image008.png)
+<img src="manual-images/image008.png" width="204">
 
 **Iron**
 
@@ -28,7 +28,7 @@ Iron is harvested from the ground by building an Iron Mine. When transported to 
 
 **Coal**
 
-![](manual-images/image009.png)
+<img src="manual-images/image009.png" width="204">
 
 Coal is harvested from the ground by building a Coal Mine. When transported to a Smelter, Coal can be converted (with Iron) into Steel. Coal should also be transported to Coal Power Plants to keep them functional.
 
@@ -36,13 +36,13 @@ Coal is harvested from the ground by building a Coal Mine. When transported to a
 
 Formed in a Smelter from Iron and Coal, Steel is necessary for creating buildings and vehicles. Steel must be transported to your various factories before it can be used to construction.
 
-![](manual-images/image010.png)
+<img src="manual-images/image010.png" width="204">
 
 **Oil**
 
 Harvested from the ground with an Oil Well, Oil is converted to gasoline when transported to a Refinery. Oil should also be transported to Oil Power Plants to keep them functional.
 
-![](manual-images/image011.png)
+<img src="manual-images/image011.png" width="204">
 
 **Xilitium**
 
@@ -54,11 +54,11 @@ The most precious of minerals, Xilitium is harvested from the ground by building
 
 The toolbar lies across the bottom of the screen and looks like this. This task bar can be hidden at anytime by pressing CTRL-H and unhidden by pressing CTRL-U.
 
-![](manual-images/image012.jpg)
+<p align="center"><img src="manual-images/image012.jpg" width="569"></p>
 
 We will break this into pieces and discuss those pieces. First is the task button bar:
 
-![](manual-images/image013.png)
+<p align="center"><img src="manual-images/image013.png" width="387"></p>
 
 These buttons bring up various windows within the game. For each button it brings it’s window to the top on the screen.
 
@@ -84,7 +84,7 @@ Next, the global status and clock bars:
 
 The four resource bars in the lower right portion of the Global Tool Bar give you a graphical read-out of your four primary resources. By rolling the cursor (mouse) over a given resource bar, you will receive a text read-out (in the Global status bars) of the current state of that resource. If your colony is in desperate need of a given resource, the appropriate resource bar will begin flashing red.
 
-![](manual-images/image014.png)
+<p align="center"><img src="manual-images/image014.png" width="461"></p>
 
 Good resource management is the key to establishing a successful economy.
 
@@ -114,7 +114,7 @@ The clock gives the elapsed game time. If the game speed is set to normal this w
 
 Next is the message window.
 
-![](manual-images/image015.jpg)
+<p align="center"><img src="manual-images/image015.jpg" width="571"></p>
 
 This will list messages from the game. Most messages will not remain in this bar for over 30 seconds. All voice messages from the game will also generate a more detailed message here.
 
@@ -124,21 +124,21 @@ This window provides information about whatever the cursor is presently over. Ex
 
 The cursor over the World Map button:
 
-![](manual-images/image016.jpg)
+<p align="center"><img src="manual-images/image016.jpg" width="571"></p>
 
 The cursor over a building (the Spaceship):
 
-![](manual-images/image017.jpg)
+<p align="center"><img src="manual-images/image017.jpg" width="571"></p>
 
 This shows the type of unit, the damage level (undamaged here) and the resources it is holding. For a factory it will also show what it is building. For an enemy unit it will show the type of unit, the player that owns it, and the damage level.
 
 The cursor over a global status bar (people):
 
-![](manual-images/image018.jpg)
+<p align="center"><img src="manual-images/image018.jpg" width="571"></p>
 
 The cursor over a selected building status bar in the main map (the Spaceship):
 
-![](manual-images/image019.jpg)
+<p align="center"><img src="manual-images/image019.jpg" width="571"></p>
 
 ### Main Maps
 
@@ -169,7 +169,7 @@ Notes on visibility:
 
 More sophisticated commands require the Local Tool Bar, which is the row of buttons at the bottom of the Main Map. Depending upon which unit is currently selected, the Local Tool Bar will alter its arrangement of buttons. Below are the possible commands you can execute from the Local Tool Bar (this is the bar with nothing selected):
 
-![](manual-images/image020.png)
+<p align="center"><img src="manual-images/image020.png" width="390"></p>
 
 **Last Attack**
 
@@ -205,7 +205,7 @@ If a vehicle-producing building is selected (like the Vehicle Factory), the Buil
 
 Below is the toolbar when a crane is selected:
 
-![](manual-images/image021.png)
+<p align="center"><img src="manual-images/image021.png" width="481"></p>
 
 **Road**
 
@@ -235,7 +235,7 @@ The World Map in the corner is your global look at the planet. Units (yours and 
 >
 > Lower right button: Toggles display of enemy units.
 
-![](manual-images/image022.png)
+<p align="center"><img src="manual-images/image022.png" width="359"></p>
 
 The various colors in the radar denote different terrain types. And the colored dots represent the buildings you have spotted of the various races. If one of your buildings is under attack you will see the building blink red.
 
@@ -245,7 +245,7 @@ The black square in the middle of the map is the part of the world displayed in 
 
 After achieving a certain level of research in the game, you can build a Command Center. With a Command Center you will find that the World Map converts into a Radar, giving you additional functionality. The World Map is static, showing buildings only. The Radar shows visibility and vehicle movement.
 
-![](manual-images/image023.png)
+<p align="center"><img src="manual-images/image023.png" width="359"></p>
 
 The clear areas are the parts of the world that are presently visible to you. All shaded areas are obscured by fog of war. The area in the center is occupied by the players buildings. The clear area to the right is occupied by a player who is an ally and therefore you can see that area live too.
 
@@ -253,7 +253,7 @@ The clear areas are the parts of the world that are presently visible to you. Al
 
 To build a building you either double click on a crane or select a crane and press the build button on the Main Map toolbar. This will bring up the following dialog:
 
-![](manual-images/image024.jpg)
+<p align="center"><img src="manual-images/image024.jpg" width="571"></p>
 
 You first pick a category in the left column. Each category will display a different set of choices in the second column. The number of items in the second column is limited by what you have researched (the selection above is after all items have been researched).
 
@@ -281,7 +281,7 @@ For Mines it shows the density (0 - 100) and quantity (0-1,000). A more dense lo
 
 To build a vehicle you either double click on the factory or select a factory and press the Build button on the Main Map toolbar. This will bring up the following dialog:
 
-![](manual-images/image025.png)
+<p align="center"><img src="manual-images/image025.png" width="540"></p>
 
 This is the dialog for the Camp but they all look the same. In the column on the left you select the unit you wish to build. In the section in the upper right it describes the selected unit.
 
@@ -305,7 +305,7 @@ So, you can place this dialog to the side to monitor construction, to place new 
 
 Research is the most important element that will contribute toward the advancement of your colony. Your scientists will be able to conduct research into many different areas, and it is up to you to choose which path(s) you want to take first. For instance, researching Advanced Construction and Manufacturing technologies will increase efficiency in these areas, allowing you to build up more quickly in the long run, but will prevent you from researching Weapons technologies as early as you might like.
 
-![](manual-images/image026.jpg)
+<p align="center"><img src="manual-images/image026.jpg" width="571"></p>
 
 The list in the left-hand column lists those items you can presently research. Each research item may have both previous research items you must complete before researching and specific buildings you must build before it can be researched.
 
@@ -371,7 +371,7 @@ Each unit (building or vehicle) has an "info box" containing all pertinent infor
 
 > *NOTE: The box will remain on the screen as long as your mouse cursor is not moving. To get rid of the box, move the mouse cursor.*
 
-![](manual-images/image027.png)
+<img src="manual-images/image027.png" width="196">
 
 These info boxes are essential to effective game-play. For vehicles, the box indicates precise damage level, as well as (for trucks) materials being transported. For buildings, the box indicates materials which are housed there, with specific amounts, as well as materials needed for construction completion (these numbers will appear in parentheses).
 

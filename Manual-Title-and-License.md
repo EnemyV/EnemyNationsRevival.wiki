@@ -2,7 +2,7 @@
 
 *Original 1996 manual, converted verbatim from the game's `manual.doc`.*
 
-![](manual-images/image001.jpg)
+<p align="center"><img src="manual-images/image001.jpg" width="555"></p>
 
 ## Enemy Nations™
 

@@ -30,11 +30,11 @@ Copyright © 1996 Windward Studios, Inc. All Rights Reserved. Windward Studios, 
 
 Uses Miles Sound System from RAD Software. Copyright © 1994-1996 by Miles Design, Inc. All Rights Reserved.
 
-![](manual-images/image110.jpg)
+<img src="manual-images/image110.jpg" width="302">
 
 **www.windward.net**
 
-![](manual-images/image111.png)
+<img src="manual-images/image111.png" width="160">
 
 ---
 

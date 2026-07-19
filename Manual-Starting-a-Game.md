@@ -8,7 +8,7 @@ After the introductory movie you will be at the main screen.
 
 Note: You can skip the introductory movie by clicking the mouse or pressing any key.
 
-![](manual-images/image002.jpg)
+<p align="center"><img src="manual-images/image002.jpg" width="569"></p>
 
 From this main screen you start a game of Enemy Nations. Your choices are described below. To choose any item, click on that button.
 
@@ -20,7 +20,7 @@ While the mission objectives here are the same for each game, the actual world c
 
 When you choose **Training Grounds** you will be presented with this dialog:
 
-![](manual-images/image003.png)
+<img src="manual-images/image003.png" width="343">
 
 *Note: Where possible we use standard Windows dialogs instead of the rendered art from the game because this prints a lot clearer in the manual.*
 
@@ -44,7 +44,7 @@ After selecting the computer difficulty and world size press the Race button whi
 
 ### Choose Race
 
-![](manual-images/image004.jpg)
+<p align="center"><img src="manual-images/image004.jpg" width="571"></p>
 
 Enemy Nations gives each race over 10 modifiers. These modifiers give each race an advantage (or disadvantage) in items as diverse as attack strength and population growth. The description for each race gives a general idea of each race’s strengths, but it is not comprehensive.
 
@@ -58,7 +58,7 @@ Once you select a race press the Start button.
 
 Which takes you to the below screen.
 
-![](manual-images/image005.jpg)
+<p align="center"><img src="manual-images/image005.jpg" width="569"></p>
 
 Read your mission carefully. You need to fully complete each mission before you can continue to the following mission. It is very easy to overlook a small part of a mission and wonder why you haven’t completed it.
 
@@ -72,7 +72,7 @@ Then press Play and the game will load the artwork and begin. Playing the game i
 
 This creates a game with one human player (that’s you) and however many computer opponents you wish to challenge.
 
-![](manual-images/image006.png)
+<p align="center"><img src="manual-images/image006.png" width="399"></p>
 
 First choose the number of computer opponents you wish to play. Based on the speed of your computer if you select above the suggested limit it will suggest that you choose less. If you select above twice the suggested limit it will refuse to start the game.
 
@@ -108,7 +108,7 @@ This brings up the standard Windows Open File dialog. Select a saved game file. 
 
 You will then see the following dialog:
 
-![](manual-images/image007.jpg)
+<p align="center"><img src="manual-images/image007.jpg" width="571"></p>
 
 This dialog allows you to pick any player in the saved game. If the saved game was a single player game then it will include all of the computer players. If it was a multi-player game then it will include all of the other human and computer players.
 

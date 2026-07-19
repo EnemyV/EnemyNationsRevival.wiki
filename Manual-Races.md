@@ -8,73 +8,73 @@ When starting a game, single or multi-player, you must choose the race you wish 
 
 Each race is unique in many ways. These descriptions will give you an idea of the major strengths and weaknesses of each race.
 
-![](manual-images/image049.png)
+<img src="manual-images/image049.png" width="208">
 
 **Human**
 
 While humans have no specific strengths, neither do they have any specific weaknesses. An all around solidly capable species.
 
-![](manual-images/image050.png)
+<img src="manual-images/image050.png" width="208">
 
 **Kintaro**
 
 The Kintaro have an incredibly high birthrate. Out of necessity farms are very productive. Their scientists are also above average.
 
-![](manual-images/image051.png)
+<img src="manual-images/image051.png" width="208">
 
 **Trisekan**
 
 A very productive race that excels at building, manufacturing, and all other facets of a civilian economy.
 
-![](manual-images/image052.png)
+<img src="manual-images/image052.png" width="208">
 
 **Crimtona**
 
 The Crimtona are the most aggressive fighters in the universe. However, they focused on assault to the exclusion of all other skills.
 
-![](manual-images/image053.png)
+<img src="manual-images/image053.png" width="208">
 
 **Blaukupa**
 
 Evolving on a planet with numerous predators, the Blaukupa have refined defense to an artform. They are also incredibly gifted farmers.
 
-![](manual-images/image054.png)
+<img src="manual-images/image054.png" width="208">
 
 **Diolian**
 
 The Diolian have devoted themselves to the pursuit of knowledge to the exclusion of everything else. They are also good basic industry workers.
 
-![](manual-images/image055.png)
+<img src="manual-images/image055.png" width="208">
 
 **Roveldan**
 
 Confident warriors skilled at both offense and defense. They are also capable of manufacturing weapons faster than anyone else.
 
-![](manual-images/image056.png)
+<img src="manual-images/image056.png" width="208">
 
 **Mendari**
 
 Nothing is known of the Mendari.
 
-![](manual-images/image057.png)
+<img src="manual-images/image057.png" width="208">
 
 **Kartugan**
 
 Skilled industrialists and researchers. However, they are not as skilled with natural resources.
 
-![](manual-images/image058.png)
+<img src="manual-images/image058.png" width="208">
 
 **Botanes**
 
 An introspective race of the most skilled warriors in the universe. Their birth rate is incredibly low.
 
-![](manual-images/image059.png)
+<img src="manual-images/image059.png" width="208">
 
 **Ekoda**
 
 A very weak race, the Ekoda excel at nothing. (This race exists to give better players a handicap.)
 
-![](manual-images/image060.png)
+<img src="manual-images/image060.png" width="208">
 
 **Byarian**
 

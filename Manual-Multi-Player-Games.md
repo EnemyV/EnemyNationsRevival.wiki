@@ -12,7 +12,7 @@ This section will first walk you through playing a multi-player game, ignoring w
 
 Choose "Create Network Game" from the Main Menu. The following window will appear:
 
-![](manual-images/image031.png)
+<p align="center"><img src="manual-images/image031.png" width="519"></p>
 
 Enter your player name, then select a name for the game you wish to publish, and enter a short description for the game. Other players choosing which game to join will see this name and description so you should list how good you are and what type of game you are looking for, etc.
 
@@ -22,7 +22,7 @@ Once you have entered this information, you will be able to adjust settings for 
 
 Now choose CONNECT. You will see a window entitled "Publish a Game" shown below:
 
-![](manual-images/image032.jpg)
+<p align="center"><img src="manual-images/image032.jpg" width="571"></p>
 
 First choose the network protocol appropriate to your network (modem users will need to click ADVANCED to enter a telephone number).
 
@@ -58,7 +58,7 @@ Once your settings are chosen, click PUBLISH GAME. Three windows will then be di
 
 A window entitled "Game Players" lists players who have joined your game.
 
-![](manual-images/image033.jpg)
+<p align="center"><img src="manual-images/image033.jpg" width="546"></p>
 
 The >> in front of a name shows you. To the right is either a description if you are waiting for that player or a percentage if that player is loading the game (at 100%, the player has landed on the planet).
 
@@ -98,7 +98,7 @@ However, this chat window is for messages to all players only. If you want priva
 
 Choose "Join Network Game" from the Main Menu. The following window will appear:
 
-![](manual-images/image034.png)
+<p align="center"><img src="manual-images/image034.png" width="361"></p>
 
 From this window, choose the network protocol appropriate to your network (modem users will need to click ADVANCED to enter a telephone number). If the host of the multi-player game entered a password when creating the game, you will need to enter the same password in order to join the game.
 
@@ -106,7 +106,7 @@ From this window, choose the network protocol appropriate to your network (modem
 
 Once your settings are chosen, click PUBLISH GAME. A window entitled "Game Players" lists potential players who are connected to the network.
 
-![](manual-images/image035.jpg)
+<p align="center"><img src="manual-images/image035.jpg" width="571"></p>
 
 All available games will be listed in the list on the left. When you select a game in the list (note "select" here means select an item in a windows list box, **not** join a game) it will give a full description of the game on the right.
 
@@ -138,7 +138,7 @@ Note: Chat from this window is between 2 players. The Chat all players can view 
 
 The e-mail window looks like this:
 
-![](manual-images/image036.png)
+<p align="center"><img src="manual-images/image036.png" width="494"></p>
 
 When the game begins you cannot send mail or initiate a chat session. You need to research the appropriate items in order to use these features. However, you can receive messages and chat from other players who have researched the appropriate items.
 
@@ -166,7 +166,7 @@ If a player leaves a multi-player game in progress, the computer AI will take ov
 
 The host may quit as a player (allowing the computer AI to take over), but stay connected as the server machine. If the person creating the game quits, all other windows will be closed and the following window will come up:
 
-![](manual-images/image037.jpg)
+<p align="center"><img src="manual-images/image037.jpg" width="571"></p>
 
 This window will also come up if you create a game with no human player. You can also access this window from the file dialog if you are the server.
 
@@ -194,7 +194,7 @@ We have IServe running on our server windward.net. However, we have included ISe
 
 All that you need to do is run IServe on any computer on the network. When you run it you will see the following:
 
-![](manual-images/image038.png)
+<p align="center"><img src="manual-images/image038.png" width="532"></p>
 
 **Name** is the server name that players should put in their advanced settings for TCP/IP (see below). **Socket** is the socket setting they should use.
 
@@ -218,7 +218,7 @@ In this section we will go through each protocol and discuss the advanced settin
 
 The advanced settings in TCP/IP looks like this:
 
-![](manual-images/image039.png)
+<p align="center"><img src="manual-images/image039.png" width="393"></p>
 
 This shows the default settings for TCP/IP.
 
@@ -238,7 +238,7 @@ Step 1: Make sure that all of your settings above are correct. If you are connec
 
 Step 2: Make sure that you can communicate with the other machine. To do this you want to **ping** the other machine. Bring up a DOS box and type **ping windward.net** (substitute the name of the server you are connectiong to). You should see a response like this:
 
-![](manual-images/image040.jpg)
+<p align="center"><img src="manual-images/image040.jpg" width="571"></p>
 
 If you get any kind of error message then you cannot communicate with that machine for some reason. If this is your problem we can't help you – you need to talk to your network support team.
 
@@ -252,7 +252,7 @@ Step 3: If you can ping the machine you want to connect to but cannot join a gam
 
 The advanced settings in IPX look like this:
 
-![](manual-images/image041.png)
+<p align="center"><img src="manual-images/image041.png" width="393"></p>
 
 The **Net Number** and **Node Number** should normally be left blank. These will identify a specific machine and can be used to connect to someone creating a game if there is a bridge or router between you and the other machine that don't pass on broadcast packets.
 
@@ -270,7 +270,7 @@ Step 2: Bring up the Advanced dialog and press the **Diagnostics** button. To ru
 
 The advanced settings in NETBIOS look like this:
 
-![](manual-images/image042.png)
+<p align="center"><img src="manual-images/image042.png" width="393"></p>
 
 The **LANA** is the LAN Adapter Number. This was originally specified so you could have multiple net cards in one computer. However, today NETBIOS generally runs on top of another protocol such as TCP/IP or IPX and each separate instance of NETBIOS has a separate LANA.
 
@@ -326,7 +326,7 @@ Step 3: If you the systems actually connect in the status box that comes up but 
 
 The advanced settings in MODEM look like this:
 
-![](manual-images/image043.png)
+<img src="manual-images/image043.png" width="344">
 
 The first setting is the **Port** number the MODEM is connected to. The combo-box will only show ports not in use so if a communication application presently is using the MODEM, you will not be able to select the correct port.
 
@@ -334,7 +334,7 @@ You must enter the phone number to call in the **Number** box. This string is pa
 
 To change the settings for the MODEM press **Settings** and you will get this dialog:
 
-![](manual-images/image044.png)
+<p align="center"><img src="manual-images/image044.png" width="443"></p>
 
 Note: A ^M (carriage return) is appended to all strings.
 
@@ -352,7 +352,7 @@ Note: When the joining player publishes a game the modem is sent the string Dial
 
 The advanced settings in TAPI look like this:
 
-![](manual-images/image045.png)
+<p align="center"><img src="manual-images/image045.png" width="401"></p>
 
 The top combo-box is a list of all TAPI devices you have installed on your system. Select the one you wish to use.
 
@@ -364,7 +364,7 @@ Direct Connect
 
 The advanced settings for Direct Connect looks like this:
 
-![](manual-images/image046.png)
+<p align="center"><img src="manual-images/image046.png" width="393"></p>
 
 Direct Connect is a fancy way of saying a serial, null-modem, or RS-232 connection. In any case, it's a connection between two machines using their serial port.
 

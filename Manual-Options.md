@@ -6,7 +6,7 @@
 
 This takes you to the general options for Enemy Nations™.
 
-![](manual-images/image047.png)
+<p align="center"><img src="manual-images/image047.png" width="562"></p>
 
 The game **Speed**, **Sound**, and **Music** volume can all be set in the game while it is playing, but you can also set it here.
 
@@ -22,7 +22,7 @@ To turn the sound off, move the slider all the way to the left. The sound volume
 
 **Advanced** brings up this dialog. It is STRONGLY recommended that you do not change anything in this dialog.
 
-![](manual-images/image048.png)
+<p align="center"><img src="manual-images/image048.png" width="499"></p>
 
 **Screen Drawing** determines which method Enemy Nations™ uses to BLT it's images to the screen. They are ordered from the fastest at the top to the safest at the bottom.
 

@@ -40,7 +40,7 @@ To do this you select a single truck and send it to a building with excess lumbe
 
 When the truck arrives you will get this dialog:
 
-![](manual-images/image028.png)
+<p align="center"><img src="manual-images/image028.png" width="415"></p>
 
 The left column is the amount of materials to place on your truck. In the example above the truck arrived empty but if the truck was not empty it’s materials would show in the left column.
 
@@ -78,7 +78,7 @@ If it’s not someone who has set you as an ally, you can still unload materials
 
 All vehicles, including trucks, can be given permanent routes. To give any vehicle a route, double click on the vehicle. (Cranes cannot be given routes because a double click on them is to build a building.) You will get a window like the one below:
 
-![](manual-images/image029.jpg)
+<p align="center"><img src="manual-images/image029.jpg" width="571"></p>
 
 Above is a truck on a route to load coal at a coal mine and unload it at a smelter. The >> before the coal mine means the truck is presently on it’s way to the coal mine.
 
@@ -264,7 +264,7 @@ When the game starts your relations with all players are set to Neutral. Also, i
 
 When you build an Embassy you can then bring up the player relations window. The Player Relations window can be accessed from the Global Tool Bar, or by double-clicking the LMB on an Embassy.
 
-![](manual-images/image030.png)
+<p align="center"><img src="manual-images/image030.png" width="546"></p>
 
 An un-selected player will be shown with their flag color. A selected player will have their name in black with the selection bar in their flag color.
 

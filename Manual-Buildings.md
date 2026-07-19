@@ -2,125 +2,38 @@
 
 # Buildings
 
-![](manual-images/image061.jpg)
-
-**Apartments** Housing for your population. Build apartments so that your population can continue to thrive. As you advance through the game, your available apartments will become more and more extravagant.
-
-![](manual-images/image062.jpg)
-
-**Assault Factory** The Assault Factory is one step up from the Weapons Factory. With the Assault Factory, you can build new types of military vehicles, as well as generate old vehicles with more efficient production.
-
-![](manual-images/image063.jpg)
-
-**Bunker** Medium-level stationary defense fortification. Use the Bunker to protect your colony from invasions.
-
-![](manual-images/image064.jpg)
-
-**Camp** Your first military installation, the Camp is used for training ground troops.
-
-**Coal Mine** Build Coal Mines over the Coal deposits. They will automatically harvest Coal from the ground, which must then be routed to a Smelter, which will convert Coal and Iron into Steel. Coal is also necessary to power your Coal Power Plants, so you may want to build Coal Power Plants near Coal Mines.
-
-![](manual-images/image065.jpg)
-
-![](manual-images/image066.jpg)
-
-**Coal Power Plant** This is your basic, level-one power plant. Power Plants are necessary to power the buildings of your colony. The Coal Power Plant requires Coal to operate, so you may want to build your Coal Power Plants near Coal Mines.
-
-![](manual-images/image067.jpg)
-
-**Command Center** The Command Center is needed for more advanced buildings and technologies, including the upgrade from a World Map to a Radar. It is not available to you until you have achieved a sufficient level of research.
-
-![](manual-images/image068.jpg)
-
-**Dread Factory** The most advanced military factory you can build. With the Dread Factory, you can build the most powerful types of military vehicles, as well as generate old vehicles with more efficient production.
-
-![](manual-images/image069.jpg)
-
-![](manual-images/image070.jpg)
-
-**Embassy** Embassies give you access to the Player Relations window, which allows you to set relations with other players, including AI players. In multi-player games, use to create alliances.
-
-**Farm** Build Farms in order to feed your people. Some terrain may be more arable than others; be careful where you place your Farms.
-
-**Fort** High-level stationary defense fortification. Use the Fort to protect your colony from invasions.
-
-![](manual-images/image071.jpg)
-
-![](manual-images/image072.jpg)
-
-**Iron Mine** Build Iron Mines over the Iron deposits. They will automatically harvest Iron from the ground, which must then be routed to a Smelter, which will convert Iron and Coal into Steel.
-
-![](manual-images/image073.jpg)
-
-**Lumber Mill** Build Lumber Mills near trees, and they will automatically harvest trees and convert them to Lumber, which you can then route to various locations. Lumber is a crucial material needed for creating new buildings.
-
-![](manual-images/image074.jpg)
-
-**Nuclear Power Plant** This is the most advanced Power Plant you can build, and the most efficient way of producing power for your colony.
-
-![](manual-images/image075.jpg)
-
-**Office Buildings** Work space for your population. Build office buildings so that your population can continue to thrive. As you advance through the game, your available office buildings will become more and more extravagant.
-
-![](manual-images/image076.jpg)
-
-**Oil Power Plant** This is your level-two power plant. The Oil Power Plant requires Oil to operate, so you may want to build your Oil Power Plants near Oil Wells.
-
-**Oil Well** Build Oil Wells over oil deposits. They will automatically harvest oil from the ground, which must then be routed to a Refinery, where the oil is converted to gasoline. Gasoline production is registered in one of the status bars in the Global Tool Bar.
-
-![](manual-images/image077.jpg)
-
-![](manual-images/image078.jpg)
-
-**Pillbox** Low-level stationary defense fortification. Use the Pillbox to protect your colony from invasions.
-
-![](manual-images/image079.jpg)
-
-**Refinery** The Refinery converts crude oil into gasoline. It is a good idea to place your Refinery near an Oil Well, so that your Trucks have a short distance to travel when routing oil.
-
-![](manual-images/image080.jpg)
-
-**Repair Facility** The Repair Facility is necessary to repair damaged vehicles.
-
-![](manual-images/image081.jpg)
-
-![](manual-images/image082.jpg)
-
-**Research Institute** Once you build a Research Institute, the Research Window will become available to you. Multiple Research Institutes will allow you to research individual items more quickly, but will now allow you to research multiple items simultaneously.
-
-**Seaport** Use your Seaport to dock Cargo Ships, which are used for routing materials across bodies of water.
-
-**Shipyard** Use the Shipyard to create a variety of sea vessels.
-
-![](manual-images/image083.jpg)
-
-![](manual-images/image084.jpg)
-
-**Smelter** The Smelter is necessary for production of Steel. Route Coal and Iron to the Smelter, and it will automatically begin generating Steel. It is generally a good idea to place the Smelter equidistant from both your Coal Mine and your Iron Mine.
-
-![](manual-images/image085.jpg)
-
-**Space Ship** Your first building, the space ship will be used by you primarily as a warehouse, storing all raw materials you land with, as well as any you may mine in the future. You cannot build another space ship.
-
-![](manual-images/image086.jpg)
-
-**Vehicle Factory** The Vehicle Factory is your first vehicle-generating installation. You can create new Cranes and Trucks from the Vehicle Factory, as well as some low-level scout vehicles.
-
-![](manual-images/image087.jpg)
-
-![](manual-images/image088.jpg)
-
-**Warehouse** Use Warehouses to store materials. Since materials have to be routed to various locations within your colony, strategic placement of Warehouses can aid in the efficiency of vehicle and materials production.
-
-**Warship Factory** Use the Warship Factory to create advanced military sea vessels.
-
-![](manual-images/image089.jpg)
-
-**Weapons Factory** The Weapons Factory is the first in a series of three military factories you can build. These installations are used to create new vehicles for doing battle with your opponents.
-
-![](manual-images/image090.jpg)
-
-**Xilitium Mine** The Xilitium Mine will become available to you in the later stages of the game, after necessary research. Xilitium, when harvested from the ground, can be very useful in the construction of advanced weapons.
+<table>
+<tr><td align="center" width="170"><img src="manual-images/image061.jpg" width="140"></td><td><b>Apartments</b><br>Housing for your population. Build apartments so that your population can continue to thrive. As you advance through the game, your available apartments will become more and more extravagant.</td></tr>
+<tr><td align="center"><img src="manual-images/image062.jpg" width="140"></td><td><b>Assault Factory</b><br>The Assault Factory is one step up from the Weapons Factory. With the Assault Factory, you can build new types of military vehicles, as well as generate old vehicles with more efficient production.</td></tr>
+<tr><td align="center"><img src="manual-images/image063.jpg" width="140"></td><td><b>Bunker</b><br>Medium-level stationary defense fortification. Use the Bunker to protect your colony from invasions.</td></tr>
+<tr><td align="center"><img src="manual-images/image064.jpg" width="140"></td><td><b>Camp</b><br>Your first military installation, the Camp is used for training ground troops.</td></tr>
+<tr><td align="center"><img src="manual-images/image065.jpg" width="140"></td><td><b>Coal Mine</b><br>Build Coal Mines over the Coal deposits. They will automatically harvest Coal from the ground, which must then be routed to a Smelter, which will convert Coal and Iron into Steel. Coal is also necessary to power your Coal Power Plants, so you may want to build Coal Power Plants near Coal Mines.</td></tr>
+<tr><td align="center"><img src="manual-images/image066.jpg" width="140"></td><td><b>Coal Power Plant</b><br>This is your basic, level-one power plant. Power Plants are necessary to power the buildings of your colony. The Coal Power Plant requires Coal to operate, so you may want to build your Coal Power Plants near Coal Mines.</td></tr>
+<tr><td align="center"><img src="manual-images/image067.jpg" width="140"></td><td><b>Command Center</b><br>The Command Center is needed for more advanced buildings and technologies, including the upgrade from a World Map to a Radar. It is not available to you until you have achieved a sufficient level of research.</td></tr>
+<tr><td align="center"><img src="manual-images/image068.jpg" width="140"></td><td><b>Dread Factory</b><br>The most advanced military factory you can build. With the Dread Factory, you can build the most powerful types of military vehicles, as well as generate old vehicles with more efficient production.</td></tr>
+<tr><td align="center"><img src="manual-images/image069.jpg" width="140"></td><td><b>Embassy</b><br>Embassies give you access to the Player Relations window, which allows you to set relations with other players, including AI players. In multi-player games, use to create alliances.</td></tr>
+<tr><td align="center"><img src="manual-images/image070.jpg" width="140"></td><td><b>Farm</b><br>Build Farms in order to feed your people. Some terrain may be more arable than others; be careful where you place your Farms.</td></tr>
+<tr><td align="center"><img src="manual-images/image071.jpg" width="140"></td><td><b>Fort</b><br>High-level stationary defense fortification. Use the Fort to protect your colony from invasions.</td></tr>
+<tr><td align="center"><img src="manual-images/image072.jpg" width="140"></td><td><b>Iron Mine</b><br>Build Iron Mines over the Iron deposits. They will automatically harvest Iron from the ground, which must then be routed to a Smelter, which will convert Iron and Coal into Steel.</td></tr>
+<tr><td align="center"><img src="manual-images/image073.jpg" width="140"></td><td><b>Lumber Mill</b><br>Build Lumber Mills near trees, and they will automatically harvest trees and convert them to Lumber, which you can then route to various locations. Lumber is a crucial material needed for creating new buildings.</td></tr>
+<tr><td align="center"><img src="manual-images/image074.jpg" width="140"></td><td><b>Nuclear Power Plant</b><br>This is the most advanced Power Plant you can build, and the most efficient way of producing power for your colony.</td></tr>
+<tr><td align="center"><img src="manual-images/image075.jpg" width="140"></td><td><b>Office Buildings</b><br>Work space for your population. Build office buildings so that your population can continue to thrive. As you advance through the game, your available office buildings will become more and more extravagant.</td></tr>
+<tr><td align="center"><img src="manual-images/image076.jpg" width="140"></td><td><b>Oil Power Plant</b><br>This is your level-two power plant. The Oil Power Plant requires Oil to operate, so you may want to build your Oil Power Plants near Oil Wells.</td></tr>
+<tr><td align="center"><img src="manual-images/image077.jpg" width="140"></td><td><b>Oil Well</b><br>Build Oil Wells over oil deposits. They will automatically harvest oil from the ground, which must then be routed to a Refinery, where the oil is converted to gasoline. Gasoline production is registered in one of the status bars in the Global Tool Bar.</td></tr>
+<tr><td align="center"><img src="manual-images/image078.jpg" width="140"></td><td><b>Pillbox</b><br>Low-level stationary defense fortification. Use the Pillbox to protect your colony from invasions.</td></tr>
+<tr><td align="center"><img src="manual-images/image079.jpg" width="140"></td><td><b>Refinery</b><br>The Refinery converts crude oil into gasoline. It is a good idea to place your Refinery near an Oil Well, so that your Trucks have a short distance to travel when routing oil.</td></tr>
+<tr><td align="center"><img src="manual-images/image080.jpg" width="140"></td><td><b>Repair Facility</b><br>The Repair Facility is necessary to repair damaged vehicles.</td></tr>
+<tr><td align="center"><img src="manual-images/image081.jpg" width="140"></td><td><b>Research Institute</b><br>Once you build a Research Institute, the Research Window will become available to you. Multiple Research Institutes will allow you to research individual items more quickly, but will now allow you to research multiple items simultaneously.</td></tr>
+<tr><td align="center"><img src="manual-images/image082.jpg" width="140"></td><td><b>Seaport</b><br>Use your Seaport to dock Cargo Ships, which are used for routing materials across bodies of water.</td></tr>
+<tr><td align="center"><img src="manual-images/image083.jpg" width="140"></td><td><b>Shipyard</b><br>Use the Shipyard to create a variety of sea vessels.</td></tr>
+<tr><td align="center"><img src="manual-images/image084.jpg" width="140"></td><td><b>Smelter</b><br>The Smelter is necessary for production of Steel. Route Coal and Iron to the Smelter, and it will automatically begin generating Steel. It is generally a good idea to place the Smelter equidistant from both your Coal Mine and your Iron Mine.</td></tr>
+<tr><td align="center"><img src="manual-images/image085.jpg" width="140"></td><td><b>Space Ship</b><br>Your first building, the space ship will be used by you primarily as a warehouse, storing all raw materials you land with, as well as any you may mine in the future. You cannot build another space ship.</td></tr>
+<tr><td align="center"><img src="manual-images/image086.jpg" width="140"></td><td><b>Vehicle Factory</b><br>The Vehicle Factory is your first vehicle-generating installation. You can create new Cranes and Trucks from the Vehicle Factory, as well as some low-level scout vehicles.</td></tr>
+<tr><td align="center"><img src="manual-images/image087.jpg" width="140"></td><td><b>Warehouse</b><br>Use Warehouses to store materials. Since materials have to be routed to various locations within your colony, strategic placement of Warehouses can aid in the efficiency of vehicle and materials production.</td></tr>
+<tr><td align="center"><img src="manual-images/image088.jpg" width="140"></td><td><b>Warship Factory</b><br>Use the Warship Factory to create advanced military sea vessels.</td></tr>
+<tr><td align="center"><img src="manual-images/image089.jpg" width="140"></td><td><b>Weapons Factory</b><br>The Weapons Factory is the first in a series of three military factories you can build. These installations are used to create new vehicles for doing battle with your opponents.</td></tr>
+<tr><td align="center"><img src="manual-images/image090.jpg" width="140"></td><td><b>Xilitium Mine</b><br>The Xilitium Mine will become available to you in the later stages of the game, after necessary research. Xilitium, when harvested from the ground, can be very useful in the construction of advanced weapons.</td></tr>
+</table>
 
 ---
 
