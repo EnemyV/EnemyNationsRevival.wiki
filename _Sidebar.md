@@ -1,5 +1,7 @@
 **[Home](Home)**
 
+**[Screenshots](Screenshots)**
+
 **Original Manual (1996)**
 - [Manual index](Manual)
 - [Title and License](Manual-Title-and-License)
